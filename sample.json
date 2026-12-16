@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Blue",
+    "height": 70,
+    "parked": 1
+  },
+  {
+    "id": "Red",
+    "height": 74,
+    "parked": 0
+  },
+  {
+    "id": "Gold",
+    "height": 78,
+    "parked": 1
+  }
+]
