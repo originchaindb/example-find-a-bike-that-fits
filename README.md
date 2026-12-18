@@ -1,6 +1,6 @@
 # Find a bike that fits
 
-**Bicycle hire** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#2902) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-a-bike-that-fits)
+**Bicycle hire** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#2902)
 
 **Is the right seat height available?** A hire desk should check the bike is back before promising it to a rider. A great fit is only half the answer.
 
